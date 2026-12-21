@@ -2,7 +2,7 @@ import { BELI_HANDLE, BELI_HREF, RACES } from "../config/personal";
 import { Section } from "./Section";
 
 /**
- * Life outside work: races in date order, then food and travel.
+ * Life outside work: races in date order, then food.
  * @param {{ id?: string }} [props]
  */
 export function PersonalSection({ id = "personal" } = {}) {
@@ -13,7 +13,7 @@ export function PersonalSection({ id = "personal" } = {}) {
       className="personal-section"
       kicker="Personal"
       title="Outside of work"
-      lede="I started racing in 2026. When I'm not training, I'm usually eating or traveling."
+      lede="I love to stay active and keep myself in a routine. I work out regularly, and when I moved to Chicago I found a newfound love for running. I started running in 2025 and began competing in 2026. First came the Shamrock Shuffle, then a half marathon, and now HYROX in 2027."
     >
       <ol className="race-grid">
         {RACES.map((race) => (
@@ -41,21 +41,15 @@ export function PersonalSection({ id = "personal" } = {}) {
           </li>
         ))}
       </ol>
-      <div className="personal-interests">
-        <div>
-          <h3>Food</h3>
-          <p>
-            I rank the places I eat on Beli. Follow me at{" "}
-            <a href={BELI_HREF} target="_blank" rel="noreferrer">
-              {BELI_HANDLE}
-            </a>
-            .
-          </p>
-        </div>
-        <div>
-          <h3>Travel</h3>
-          <p>I love to travel and try the local food wherever I land.</p>
-        </div>
+      <div className="personal-food">
+        <h3>Food</h3>
+        <p>
+          I rank the places I eat on Beli. Follow me at{" "}
+          <a href={BELI_HREF} target="_blank" rel="noreferrer">
+            {BELI_HANDLE}
+          </a>
+          .
+        </p>
       </div>
     </Section>
   );

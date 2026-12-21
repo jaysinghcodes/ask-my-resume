@@ -48,7 +48,7 @@
 }
 
 .race-body h3,
-.personal-interests h3 {
+.personal-food h3 {
   margin: 4px 0 0;
   font-family: var(--sans);
   font-size: 19px;
@@ -57,28 +57,24 @@
 }
 
 .race-body p,
-.personal-interests p {
+.personal-food p {
   margin: 8px 0 0;
   font-size: 16px;
   line-height: 1.6;
 }
 
-.personal-interests {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+.personal-food {
   margin-top: 36px;
 }
 
-.personal-interests a {
+.personal-food a {
   color: var(--ink);
   text-decoration: none;
   border-bottom: 1px solid var(--accent);
 }
 
 @media (max-width: 760px) {
-  .race-grid,
-  .personal-interests {
+  .race-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
