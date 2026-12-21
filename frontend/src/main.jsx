@@ -12,6 +12,7 @@ import "./styles/tokens.css";
 import "./styles/shell.css";
 import "./styles/ask.css";
 import "./styles/resume.css";
+import "./styles/personal.css";
 import App from "./App.jsx";
 import { canHydrate } from "./can-hydrate.js";
 

@@ -6,6 +6,7 @@ export { Section } from "./Section";
 export { MobileMenu } from "./MobileMenu";
 export { ScrollToHash } from "./ScrollToHash";
 export { ExperienceSection } from "./ExperienceSection";
+export { PersonalSection } from "./PersonalSection";
 export { ProjectCard } from "./ProjectCard";
 export { ProjectsSection } from "./ProjectsSection";
 export { SkillsSection } from "./SkillsSection";

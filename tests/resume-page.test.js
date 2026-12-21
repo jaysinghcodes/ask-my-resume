@@ -62,12 +62,14 @@ describe("resume page", () => {
       "Experience",
       "Projects",
       "Ask Jay",
+      "Personal",
       "Contact",
     ]);
     expect(items.map((section) => section.to)).toEqual([
       "/#experience",
       "/#projects",
       "/#ask",
+      "/#personal",
       "/#contact",
     ]);
 
